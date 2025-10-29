@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f8fa;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+  }
+  
+  header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  #recherche {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  #recherche input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  #recherche button {
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: none;
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+    margin-left: 5px;
+  }
+  
+  #recherche button:hover {
+    background-color: #0056b3;
+  }
+  
+  #infos {
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: bold;
+  }
+  
+  #jobs {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  
+  .job {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  }
+  
+  .job h3 {
+    margin: 0 0 10px;
+    color: #34495e;
+  }
+  
+  .job p {
+    margin: 5px 0;
+  }
+  
+  .job a {
+    text-decoration: none;
+    color: #007BFF;
+    font-weight: bold;
+  }
+  
+  footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #777;
+  }
+  
